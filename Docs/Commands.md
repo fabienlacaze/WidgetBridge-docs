@@ -1,6 +1,6 @@
 # Commands
 
-30 JSON commands (see [Protocol](Protocol.md)) and 13 console commands.
+31 JSON commands (see [Protocol](Protocol.md)) and 13 console commands.
 
 Paths are content paths without the object suffix (`/Game/UI/WBP_HUD`). Save with `save` (or `set_widget_property`, which saves by default) before closing the editor.
 
@@ -776,6 +776,18 @@ Answer:
     "saved": true
   }
 }
+```
+
+## Plugin
+
+### `get_version`
+
+Name and version of the plugin, and the number of its commands.
+
+No arguments.
+
+```json
+{"id": "1", "command": "get_version", "args": {}}
 ```
 
 ## Console commands

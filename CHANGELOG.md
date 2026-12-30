@@ -2,7 +2,7 @@
 
 ## 1.2.0 (2026-11-18)
 
-- 30 JSON commands: widget and slot properties, style and slot copy, wrapping, named slots (master and child blueprints),
+- 31 JSON commands: widget and slot properties, style and slot copy, wrapping, named slots (master and child blueprints),
   class defaults and enum properties, batch creation, deletion by name pattern, asset duplication.
 - Console commands Compare, SetVis, Delete, Move, FreezeVisibility, DumpTree.
 - All messages in English. Documentation split into pages (Docs/README.md).

@@ -46,7 +46,7 @@ The widget blueprint is created with both widgets in place. `WidgetBridge.Sync` 
 
 ## What it can do
 
-30 commands: create, duplicate and reparent widget blueprints; add, rename, move, wrap and delete widgets; widget and slot
+31 commands: create, duplicate and reparent widget blueprints; add, rename, move, wrap and delete widgets; widget and slot
 properties; copy styles and layout; named slots for master and child blueprints. Each one, with an example:
 [Docs/Commands.md](Docs/Commands.md).
 
@@ -54,4 +54,6 @@ properties; copy styles and layout; named slots for master and child blueprints.
 
 Unreal Engine 5.7, Windows 64-bit. For assistants: Python 3.9 or newer. Editor-only: nothing is added to packaged games.
 
-Documentation: [Docs/README.md](Docs/README.md). Copyright (c) 2026 Fabien Lacaze, see `LICENSE.md`.
+Documentation: [Docs/README.md](Docs/README.md). Diagrams: [How it works](Docs/How-It-Works.md). Copyright (c) 2026 Fabien Lacaze, see `LICENSE.md`.
+
+Questions and problems: [open an issue](https://github.com/fabienlacaze/WidgetBridge-docs/issues).
